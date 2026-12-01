@@ -1,11 +1,11 @@
-# November 30
+# December 1
 
 ## News:
 
+- [Introducing Stream-Source: Virtual-Thread Friendly Data Streaming](https://spring.io/blog/2026/12/01/stream-source-announcement)
 - [This Week in Spring - December 1st, 2026 ](https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026)
 - [From ChatMemory to the Session API in Spring AI 2.1](https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api)
-- [Decision Models in Spring AI 2.1: Yes, No, and How Sure](https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges)
-- [A Bootiful Podcast: Cora Iberkleid on AI, Microservices, and the Future of Software Upgrades](https://spring.io/blog/2026/11/26/a-bootiful-podcast-cora-iberkleid)
+- [Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb](https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
@@ -24,6 +24,7 @@
 ## YouTube:
 
 - [Spring Office Hours: S5E31 - Spring Boot 4.2 Release Party with Phil Webb](https://www.youtube.com/watch?v=ZXNRE0Vt_K0) - SpringSourceDev
+- [TrueSource by Broadcom](https://www.youtube.com/watch?v=vF5wbpfjXY4) - SpringSourceDev
 - [Thankful Coffee+Software](https://www.youtube.com/watch?v=m2Z6fchF1zQ) - Coffee + Software
 - [JetBrains' 2027 Roadmap: a Polyglot IDE, Air, and Headless AI Agents | JetBrains CEO Kirill Skrygan](https://www.youtube.com/watch?v=RwKQd_QViZo) - Coffee + Software
 - [RestTemplate Is Deprecated. Here's How to Upgrade Your App (Spring Boot 4.2)](https://www.youtube.com/watch?v=gh7i3FKmubk) - Dan Vega
@@ -32,7 +33,6 @@
 - [Add a Blog to Your Spring Boot App (No WordPress Needed)](https://www.youtube.com/watch?v=hbBeKGWt_5w) - Dan Vega
 - [Spring Office Hours: S5E30 - What’s New in IntelliJ IDEA and AIR with Anton Arhipov](https://www.youtube.com/watch?v=zlk7Q67Ezhg) - SpringSourceDev
 - [Can MCP tools use Spring HTTP interfaces?](https://www.youtube.com/watch?v=tp2ILqd2XXg) - Dan Vega
-- [Spring Office Hours: S5E29 - Spring AI ACP Harness Client](https://www.youtube.com/watch?v=VJm515IAZlA) - SpringSourceDev
 
 ## Demos:
 
