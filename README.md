@@ -1,11 +1,11 @@
-# December 1
+# December 3
 
 ## News:
 
+- [A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg](https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin)
 - [Introducing Stream-Source: Virtual-Thread Friendly Data Streaming](https://spring.io/blog/2026/12/01/stream-source-announcement)
 - [This Week in Spring - December 1st, 2026 ](https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026)
 - [From ChatMemory to the Session API in Spring AI 2.1](https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api)
-- [Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb](https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
@@ -13,8 +13,6 @@
 
 ## Recent Enterprise Releases:
 
-- November 25
-  - Spring Hateoas 1.5.9 (Enterprise)
 - November 30
   - Spring Boot 2.7.36.1 (Enterprise)
 ## Releases coming soon:
@@ -23,6 +21,9 @@
 
 ## YouTube:
 
+- [Spring Boot 4 Crash Course](https://www.youtube.com/watch?v=ABEEqNEGc7w) - Dan Vega
+- [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
+- [Learn What's New in Spring Boot 4 (Course Trailer)](https://www.youtube.com/watch?v=9VqHHlJxpuY) - Dan Vega
 - [Spring Office Hours: S5E31 - Spring Boot 4.2 Release Party with Phil Webb](https://www.youtube.com/watch?v=ZXNRE0Vt_K0) - SpringSourceDev
 - [TrueSource by Broadcom](https://www.youtube.com/watch?v=vF5wbpfjXY4) - SpringSourceDev
 - [Thankful Coffee+Software](https://www.youtube.com/watch?v=m2Z6fchF1zQ) - Coffee + Software
@@ -30,9 +31,6 @@
 - [RestTemplate Is Deprecated. Here's How to Upgrade Your App (Spring Boot 4.2)](https://www.youtube.com/watch?v=gh7i3FKmubk) - Dan Vega
 - [Spring AI 2.1 Decision Models: Stop Parsing AI Text](https://www.youtube.com/watch?v=iiwzX-70o9I) - Dan Vega
 - [AGENTS.md Is the Ask. Not the Check.](https://www.youtube.com/watch?v=meQlaQiM6jY) - Dan Vega
-- [Add a Blog to Your Spring Boot App (No WordPress Needed)](https://www.youtube.com/watch?v=hbBeKGWt_5w) - Dan Vega
-- [Spring Office Hours: S5E30 - What’s New in IntelliJ IDEA and AIR with Anton Arhipov](https://www.youtube.com/watch?v=zlk7Q67Ezhg) - SpringSourceDev
-- [Can MCP tools use Spring HTTP interfaces?](https://www.youtube.com/watch?v=tp2ILqd2XXg) - Dan Vega
 
 ## Demos:
 
