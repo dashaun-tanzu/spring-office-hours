@@ -1,15 +1,15 @@
-# December 4
+# December 5
 
 ## News:
 
+- [Managed Secrets with Spring Vault revisited](https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited)
 - [A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg](https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin)
 - [Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin](https://spring.io/blog/2026/12/03/spring-ai-agent-announcement)
 - [Introducing Stream-Source: Virtual-Thread Friendly Data Streaming](https://spring.io/blog/2026/12/01/stream-source-announcement)
-- [This Week in Spring - December 1st, 2026 ](https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026)
+- [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
-- [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
-- [Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released)
+- [Spring Cloud 2026.0.0 (aka Paddington) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released)
 
 ## Recent Enterprise Releases:
 
@@ -18,19 +18,20 @@
 ## Releases coming soon:
 
 - Spring Tools 5.5.0.RELEASE (Dec 9)
+- Spring Release Actions 0.0.10 (Dec 15)
 
 ## YouTube:
 
+- [Dynamic Client Registration with Spring AI MCP Security](https://www.youtube.com/watch?v=aGSjjnvEZF4) - Coffee + Software
+- [The New Session Memory in Spring AI 2.1](https://www.youtube.com/watch?v=pYmMEyWnAxk) - Coffee + Software
+- [Hello, Wrap! (my AI-first video recorder for MacOS)](https://www.youtube.com/watch?v=Z6ZdR_uaUw8) - Dan Vega
+- [Rossen Stoyanchev and Sebastien Deleuze on Stream-Source, the new Streaming Abstraction](https://www.youtube.com/watch?v=mu-pqthdKFI) - Coffee + Software
+- [Build Your First AI Agent Team in Java with Spring AI Agent](https://www.youtube.com/watch?v=mpobq_3ITaA) - Dan Vega
+- [Stream Source: Streaming in Java with Virtual Threads](https://www.youtube.com/watch?v=UVYkfc7t04E) - Dan Vega
 - [Build iOS, iPadOS, Android, Desktop, and Web Apps with Kotlin Multiplatform](https://www.youtube.com/watch?v=BcozHtrYhrw) - Coffee + Software
 - [The DataDog State of Java 2026 Report](https://www.youtube.com/watch?v=hlFZiG8HIMQ) - Coffee + Software
 - [Your AI Chatbot Needs a Bouncer](https://www.youtube.com/watch?v=vRv4k2y_XAY) - Dan Vega
-- [The New Spring AI Agent Module](https://www.youtube.com/watch?v=fbWIp9HZKto) - Coffee + Software
-- [Spring Boot 4 Crash Course](https://www.youtube.com/watch?v=ABEEqNEGc7w) - Dan Vega
 - [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
-- [Learn What's New in Spring Boot 4 (Course Trailer)](https://www.youtube.com/watch?v=9VqHHlJxpuY) - Dan Vega
-- [Spring Office Hours: S5E31 - Spring Boot 4.2 Release Party with Phil Webb](https://www.youtube.com/watch?v=ZXNRE0Vt_K0) - SpringSourceDev
-- [TrueSource by Broadcom](https://www.youtube.com/watch?v=vF5wbpfjXY4) - SpringSourceDev
-- [Thankful Coffee+Software](https://www.youtube.com/watch?v=m2Z6fchF1zQ) - Coffee + Software
 
 ## Demos:
 
