@@ -3,13 +3,13 @@
 ## News:
 
 - [This Week in Spring - December 8th, 2026 ](https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026)
+- [Fullstack rendering with Spring and Compose HTML](https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html)
 - [Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32)
 - [Managed Secrets with Spring Vault revisited](https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited)
-- [A Bootiful Podcast: Vaadin's Leif Åstrand and Marcus Hellberg](https://spring.io/blog/2026/12/03/a-bootiful-podcast-vaadin)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
-- [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
-- [Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
+- [Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released)
+- [Spring Cloud 2026.0.0 (aka Paddington) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released)
 
 ## Releases coming soon:
 
