@@ -1,12 +1,12 @@
-# December 8
+# December 9
 
 ## News:
 
-- [This Week in Spring - December 8th, 2026 ](https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026)
+- [Inside ModelGraphAgent: your agent as a graph](https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent)
 - [Fullstack rendering with Spring and Compose HTML](https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html)
+- [This Week in Spring - December 8th, 2026 ](https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026)
 - [Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32)
-- [Managed Secrets with Spring Vault revisited](https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited)
-- [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
+- [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
 - [Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released)
 - [Spring Cloud 2026.0.0 (aka Paddington) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2026-0-0-has-been-released)
@@ -14,6 +14,7 @@
 ## Releases coming soon:
 
 - Spring Tools 5.5.0.RELEASE (Dec 9)
+- Spring Security Release Tools 1.1.10 (Dec 9)
 - Spring Release Actions 0.0.10 (Dec 15)
 - Reactor 2025.0.10 (Dec 17)
 - Reactor 2026.0.1 (Dec 17)
@@ -126,6 +127,8 @@
 
 ## YouTube:
 
+- [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0) - Dan Vega
+- [Fullstack rendering with Spring and Compose HTML](https://www.youtube.com/watch?v=_MeIh0WIJwI) - Coffee + Software
 - [Spring AI Agent with Eric Bottard and Sebastien Deleuze on a Bootiful Podcast](https://www.youtube.com/watch?v=J6XFp2eMi0I) - Coffee + Software
 - [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
 - [Rain - Better IaC Tooling](https://www.youtube.com/watch?v=qmNLsuO_KAg) - Coffee + Software
@@ -134,8 +137,6 @@
 - [Reactive vs. Virtual Threads: The Gap Nobody Talks About](https://www.youtube.com/watch?v=3uxZJ70OXkg) - Coffee + Software
 - [Dynamic Client Registration with Spring AI MCP Security](https://www.youtube.com/watch?v=aGSjjnvEZF4) - Coffee + Software
 - [The New Session Memory in Spring AI 2.1](https://www.youtube.com/watch?v=pYmMEyWnAxk) - Coffee + Software
-- [Hello, Wrap! (my AI-first video recorder for MacOS)](https://www.youtube.com/watch?v=Z6ZdR_uaUw8) - Dan Vega
-- [Rossen Stoyanchev and Sebastien Deleuze on Stream-Source, the new Streaming Abstraction](https://www.youtube.com/watch?v=mu-pqthdKFI) - Coffee + Software
 
 ## Demos:
 
