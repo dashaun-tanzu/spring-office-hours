@@ -1,4 +1,4 @@
-# December 11
+# December 12
 
 ## News:
 
@@ -6,7 +6,7 @@
 - [Managed Certificates with Spring Vault](https://spring.io/blog/2026/12/10/vault-managed-certificates)
 - [Spring Tools 5.5.0 released](https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released)
 - [Inside ModelGraphAgent: your agent as a graph](https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent)
-- [This Week in Spring - December 8th, 2026 ](https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026)
+- [Fullstack rendering with Spring and Compose HTML](https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
