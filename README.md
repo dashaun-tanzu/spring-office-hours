@@ -1,4 +1,4 @@
-# December 13
+# December 14
 
 ## News:
 
@@ -6,7 +6,7 @@
 - [Managed Certificates with Spring Vault](https://spring.io/blog/2026/12/10/vault-managed-certificates)
 - [Spring Tools 5.5.0 released](https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released)
 - [Inside ModelGraphAgent: your agent as a graph](https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent)
-- [This Week in Spring - December 8th, 2026 ](https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026)
+- [Fullstack rendering with Spring and Compose HTML](https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
@@ -125,6 +125,7 @@
 
 ## YouTube:
 
+- [Spring Office Hours: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁](https://www.youtube.com/watch?v=7Dqv3E2-ZYI) - SpringSourceDev
 - [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) - Dan Vega
 - [Nano Banana 3: Edit One Part Without Changing the Rest](https://www.youtube.com/watch?v=WP0mTztX9lI) - Dan Vega
 - [Fullstack rendering with Spring and Compose HTML](https://www.youtube.com/watch?v=_MeIh0WIJwI) - Coffee + Software
@@ -134,7 +135,6 @@
 - [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
 - [Rain - Better IaC Tooling](https://www.youtube.com/watch?v=qmNLsuO_KAg) - Coffee + Software
 - [Sebastian Aigner on Kotlin Multiplatform](https://www.youtube.com/watch?v=KC24HCjwhLQ) - Coffee + Software
-- [Randy Shoup, SVP of engineering at CircleCI](https://www.youtube.com/watch?v=7pB3MIm7kxs) - Coffee + Software
 
 ## Demos:
 
