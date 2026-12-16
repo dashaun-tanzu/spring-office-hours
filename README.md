@@ -1,19 +1,18 @@
-# December 14
+# December 16
 
 ## News:
 
+- [This Week in Spring - December 15th, 2026 ](https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026)
+- [Spring Office Hours Podcast: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁](https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33)
 - [A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development](https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon)
 - [Managed Certificates with Spring Vault](https://spring.io/blog/2026/12/10/vault-managed-certificates)
 - [Spring Tools 5.5.0 released](https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released)
-- [Inside ModelGraphAgent: your agent as a graph](https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent)
-- [Fullstack rendering with Spring and Compose HTML](https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
-- [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
+- [Spring Cloud 2025.1.5 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/11/20/spring-cloud-2025-1-5-has-been-released)
 
 ## Releases coming soon:
 
-- Spring Release Actions 0.0.10 (Dec 15)
 - Reactor 2025.0.10 (Dec 17)
 - Reactor 2026.0.1 (Dec 17)
 - Reactor Core 3.8.10 (Dec 17)
@@ -125,6 +124,7 @@
 
 ## YouTube:
 
+- [Spring AI Agent: Build Multi-Step AI Agents in Java (RAG, MCP, A2A and More)](https://www.youtube.com/watch?v=wqEc46ZaMxI) - Coffee + Software
 - [Spring Office Hours: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁](https://www.youtube.com/watch?v=7Dqv3E2-ZYI) - SpringSourceDev
 - [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) - Dan Vega
 - [Nano Banana 3: Edit One Part Without Changing the Rest](https://www.youtube.com/watch?v=WP0mTztX9lI) - Dan Vega
@@ -134,7 +134,6 @@
 - [Spring AI Agent with Eric Bottard and Sebastien Deleuze on a Bootiful Podcast](https://www.youtube.com/watch?v=J6XFp2eMi0I) - Coffee + Software
 - [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
 - [Rain - Better IaC Tooling](https://www.youtube.com/watch?v=qmNLsuO_KAg) - Coffee + Software
-- [Sebastian Aigner on Kotlin Multiplatform](https://www.youtube.com/watch?v=KC24HCjwhLQ) - Coffee + Software
 
 ## Demos:
 
