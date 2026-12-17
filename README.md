@@ -1,16 +1,138 @@
-# December 16
+# December 17
 
 ## News:
 
+- [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
+- [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
+- [Spring Tools for coding agents: Ten things to ask your agent](https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents)
 - [This Week in Spring - December 15th, 2026 ](https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026)
-- [Spring Office Hours Podcast: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁](https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33)
-- [A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development](https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon)
-- [Managed Certificates with Spring Vault](https://spring.io/blog/2026/12/10/vault-managed-certificates)
 - [Spring Tools 5.5.0 released](https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released)
 - [Spring AI 2.1.0 GA and 2.0.3 GA Available Now](https://spring.io/blog/2026/11/20/spring-ai-2-1-0-GA-available-now)
 - [Spring Boot 4.0.10 available now](https://spring.io/blog/2026/11/20/spring-boot-4-0-10-available-now)
 - [Spring Boot 4.1.3 available now](https://spring.io/blog/2026/11/20/spring-boot-4-1-3-available-now)
 
+## Recent Enterprise Releases:
+
+- December 17
+  - Reactor 2024.0.21 (Enterprise)
+  - Reactor 2020.0.54 (Enterprise)
+  - Reactor Core 3.4.46 (Enterprise)
+  - Reactor Core 3.7.22 (Enterprise)
+  - Spring Cloud Circuitbreaker 3.2.5 (Enterprise)
+  - Spring Cloud Zookeeper 4.2.5 (Enterprise)
+  - Spring Batch 5.2.8 (Enterprise)
+  - Spring Batch 4.3.15 (Enterprise)
+  - Spring Integration 5.5.24 (Enterprise)
+  - Spring Integration 6.5.13 (Enterprise)
+  - Spring Integration 6.4.15 (Enterprise)
+  - Spring Integration 7.0.8.1 (Enterprise)
+  - Spring Integration 7.1.3.1 (Enterprise)
+  - Spring Integration 7.2.0.1 (Enterprise)
+  - Spring Cloud Stream 4.2.9 (Enterprise)
+  - Spring Session 2021.2.9 (Enterprise)
+  - Spring Session 3.4.11 (Enterprise)
+  - Spring Session 3.5.9 (Enterprise)
+  - Spring Session 4.0.6.1 (Enterprise)
+  - Spring Session 4.2.0.1 (Enterprise)
+  - Spring Session 4.1.2.1 (Enterprise)
+  - Spring Cloud Openfeign 4.2.8 (Enterprise)
+  - Spring Shell 2.1.21 (Enterprise)
+  - Spring Shell 3.4.4 (Enterprise)
+  - Spring Authorization Server 1.4.13 (Enterprise)
+  - Spring Authorization Server 1.5.10 (Enterprise)
+  - Spring Cloud Task 3.2.8 (Enterprise)
+  - Spring Cloud Consul 4.2.5 (Enterprise)
+  - Spring Kafka 2.8.15 (Enterprise)
+  - Spring Kafka 3.3.19 (Enterprise)
+  - Spring Kafka 2.9.17 (Enterprise)
+  - Spring Kafka 4.2.0.1 (Enterprise)
+  - Spring Kafka 4.1.3.1 (Enterprise)
+  - Spring Kafka 4.0.9.1 (Enterprise)
+  - Spring Cloud Commons 4.3.5 (Enterprise)
+  - Spring Cloud Commons 4.2.8 (Enterprise)
+  - Spring Cloud Commons 3.1.12 (Enterprise)
+  - Spring Cloud Commons 5.1.0.1 (Enterprise)
+  - Spring Cloud Commons 5.0.5.1 (Enterprise)
+  - Spring Cloud Config 3.1.17 (Enterprise)
+  - Spring Cloud Config 4.2.11 (Enterprise)
+  - Spring Cloud Config 4.3.7 (Enterprise)
+  - Spring Cloud Config 5.1.0.1 (Enterprise)
+  - Spring Cloud Config 5.0.7.1 (Enterprise)
+  - Micrometer 1.9.21 (Enterprise)
+  - Micrometer 1.14.19 (Enterprise)
+  - Micrometer 1.15.15 (Enterprise)
+  - Micrometer 1.16.9.1 (Enterprise)
+  - Micrometer 1.17.3.1 (Enterprise)
+  - Spring Cloud Release 2021.0.17 (Enterprise)
+  - Spring Cloud Release 2024.0.10 (Enterprise)
+  - Spring Cloud Release 2025.0.6 (Enterprise)
+  - Spring Cloud Release 2026.0.0.1 (Enterprise)
+  - Spring Cloud Release 2025.1.5.1 (Enterprise)
+  - Spring Ldap 2.4.8 (Enterprise)
+  - Spring Ldap 3.2.21 (Enterprise)
+  - Spring Ldap 3.3.11 (Enterprise)
+  - Spring Ldap 4.0.8 (Enterprise)
+  - Spring Ldap 4.1.4 (Enterprise)
+  - Spring Ldap 4.2.1 (Enterprise)
+  - Spring Ldap 4.1.3.1 (Enterprise)
+  - Spring Ldap 4.0.7.1 (Enterprise)
+  - Spring Ldap 4.2.0.1 (Enterprise)
+  - Micrometer Tracing 1.4.18 (Enterprise)
+  - Micrometer Tracing 1.5.15 (Enterprise)
+  - Spring Cloud Kubernetes 2.1.12 (Enterprise)
+  - Spring Cloud Kubernetes 3.2.6 (Enterprise)
+  - Spring Cloud Kubernetes 3.3.6 (Enterprise)
+  - Spring Cloud Gateway 3.1.16 (Enterprise)
+  - Spring Cloud Gateway 4.2.12 (Enterprise)
+  - Spring Cloud Gateway 4.3.8 (Enterprise)
+  - Spring Cloud Gateway 5.1.0.1 (Enterprise)
+  - Spring Cloud Gateway 5.0.5.1 (Enterprise)
+  - Spring Cloud Vault 4.2.7 (Enterprise)
+  - Spring Cloud Build 3.1.18 (Enterprise)
+  - Spring Cloud Build 4.2.9 (Enterprise)
+  - Spring Cloud Build 4.3.7 (Enterprise)
+  - Spring Cloud Build 5.0.5.1 (Enterprise)
+  - Spring Cloud Build 5.1.0.1 (Enterprise)
+  - Spring Cloud Netflix 4.2.7 (Enterprise)
+  - Spring Cloud Function 4.2.10 (Enterprise)
+  - Spring Boot 2.7.37 (Enterprise)
+  - Spring Boot 3.4.20 (Enterprise)
+  - Spring Boot 3.5.19 (Enterprise)
+  - Spring Boot 4.0.10.1 (Enterprise)
+  - Spring Boot 4.1.3.1 (Enterprise)
+  - Spring Boot 4.2.0.1 (Enterprise)
+  - Spring Boot 2.7.37.1 (Enterprise)
+  - Reactor Pool 1.1.12 (Enterprise)
+  - Spring Ai 2.0.3.1 (Enterprise)
+  - Spring Ai 2.1.0.1 (Enterprise)
+  - Spring Ai 1.1.11 (Enterprise)
+  - Spring Ai 1.0.12 (Enterprise)
+  - Spring Amqp 4.2.0.1 (Enterprise)
+  - Spring Amqp 4.1.3.1 (Enterprise)
+  - Spring Amqp 4.0.7.1 (Enterprise)
+  - Spring Security 7.1.3.1 (Enterprise)
+  - Spring Security 7.0.9.1 (Enterprise)
+  - Spring Security 7.2.0.1 (Enterprise)
+  - Spring Security 5.7.28 (Enterprise)
+  - Spring Security 5.8.30 (Enterprise)
+  - Spring Security 6.4.21 (Enterprise)
+  - Spring Security 6.5.14 (Enterprise)
+  - Spring Security 7.0.10 (Enterprise)
+  - Spring Security 7.1.4 (Enterprise)
+  - Spring Security 7.2.1 (Enterprise)
+  - Spring Webflow 2.5.3 (Enterprise)
+  - Spring Webflow 3.0.3 (Enterprise)
+  - Spring Webflow 4.0.2.1 (Enterprise)
+  - Spring Cloud Bus 4.2.5 (Enterprise)
+  - Reactor Netty 1.2.21 (Enterprise)
+  - Reactor Netty 1.0.55 (Enterprise)
+  - Spring Framework 5.2.28.RELEASE (Enterprise)
+  - Spring Framework 5.3.52 (Enterprise)
+  - Spring Framework 6.0.34 (Enterprise)
+  - Spring Framework 6.1.31 (Enterprise)
+  - Spring Framework 6.2.22 (Enterprise)
+  - Spring Framework 7.0.11.1 (Enterprise)
+  - Spring Framework 7.1.0.1 (Enterprise)
 ## Releases coming soon:
 
 - Reactor 2025.0.10 (Dec 17)
@@ -124,6 +246,7 @@
 
 ## YouTube:
 
+- [OpenAI Skydive: An AI That Works Alongside You (First Look)](https://www.youtube.com/watch?v=6Vh6OyBQCeg) - Dan Vega
 - [Spring AI Agent: Build Multi-Step AI Agents in Java (RAG, MCP, A2A and More)](https://www.youtube.com/watch?v=wqEc46ZaMxI) - Coffee + Software
 - [Spring Office Hours: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁](https://www.youtube.com/watch?v=7Dqv3E2-ZYI) - SpringSourceDev
 - [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) - Dan Vega
@@ -133,7 +256,19 @@
 - [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0) - Dan Vega
 - [Spring AI Agent with Eric Bottard and Sebastien Deleuze on a Bootiful Podcast](https://www.youtube.com/watch?v=J6XFp2eMi0I) - Coffee + Software
 - [Spring Office Hours: S5E32 - Discover Spring AI Agent with Sébastien Deleuze](https://www.youtube.com/watch?v=PwSIpTFf5m8) - SpringSourceDev
-- [Rain - Better IaC Tooling](https://www.youtube.com/watch?v=qmNLsuO_KAg) - Coffee + Software
 
 ## Demos:
+
+- [gemfire-data-ingest-demo](https://github.com/dashaun-tanzu/gemfire-data-ingest-demo) - Demonstrate Postgres vs Gemfire, writing and reading, a simple dataset, with zero optimizations.
+- [saa-concourse-pipelines-demo](https://github.com/dashaun-tanzu/saa-concourse-pipelines-demo) - Self-hosted Concourse demo that discovers Java/Spring Boot repos across GitHub orgs and GitLab groups, runs Spring Application Advisor against each, and opens upgrade pull/merge requests. Includes a local Nexus proxy for Spring Enterprise artifacts. Works on macOS and Linux.
+- [vuln-chain-3-4-14-demo](https://github.com/dashaun-tanzu/vuln-chain-3-4-14-demo) - Vulnerability chaining demo: a Spring Boot container image that scans clean in Trivy is still exploitable via one medium Spring CVE plus a container misconfiguration
+- [saa-cves-1-5-demo](https://github.com/dashaun-tanzu/saa-cves-1-5-demo) - Advisor demo from Spring Boot 1.5, OWASP dependency check for CVEs
+- [saa-cves-2-6-trivy-demo](https://github.com/dashaun-tanzu/saa-cves-2-6-trivy-demo) - Spring Application Advisor upgrading a Spring Boot 2.6 app, with Trivy counting CVEs before and after
+- [saa-patch-2-6-trivy-demo](https://github.com/dashaun-tanzu/saa-patch-2-6-trivy-demo) - Spring Application Advisor: upgrade Spring Boot 2.6 to 4.1, then patch every dependency to its latest patch release. CVE counts from Trivy scanning the advisor CycloneDX SBOM.
+- [saa-hello-world-2-6-demo](https://github.com/dashaun-tanzu/saa-hello-world-2-6-demo) - Demonstrating advisor --squash feature, builds native image
+- [saa-hello-world-1-5-demo](https://github.com/dashaun-tanzu/saa-hello-world-1-5-demo) - Spring Application Advisor Upgrade Example from Spring Boot 1.5
+- [advisor-pin-unpin-demo](https://github.com/dashaun-tanzu/advisor-pin-unpin-demo) - How Spring Application Advisor handles pinned dependency versions when you patch CVEs and then upgrade Spring Boot
+- [advisor-pin-unpin-petclinic-demo](https://github.com/dashaun-tanzu/advisor-pin-unpin-petclinic-demo) - Spring PetClinic patched with Spring Application Advisor, then upgraded from Spring Boot 2.7 and Java 8 to Boot 4.1, tracking startup, memory, CVEs, and pinned dependencies
+- [saa-petclinic-demo](https://github.com/dashaun-tanzu/saa-petclinic-demo) - Spring Application Advisor upgrading Spring PetClinic, from Java 8 and Spring Boot 2.7, step-by-step to the latest version of Spring Boot with a modern version of Java
+- [saa-petclinic-squashed-demo](https://github.com/dashaun-tanzu/saa-petclinic-squashed-demo) - Advisor upgrading Spring Pet Clinic from Spring Boot 2.7.3 using --squash, showing startup time and memory improvements
 
