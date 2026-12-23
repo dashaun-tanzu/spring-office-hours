@@ -1,7 +1,8 @@
-# December 22
+# December 23
 
 ## News:
 
+- [This Week in Spring - December 22nd, 2026](https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026)
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
 - [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
 - [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
@@ -9,7 +10,6 @@
 - [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
 - [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 - [Spring AI Agent meets A2A: calling and exposing agents across the network](https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a)
-- [Spring Tools for coding agents: Ten things to ask your agent](https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents)
 
 ## Recent Enterprise Releases:
 
