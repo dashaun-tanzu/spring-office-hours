@@ -1,11 +1,11 @@
-# December 23
+# December 24
 
 ## News:
 
 - [This Week in Spring - December 22nd, 2026](https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026)
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
-- [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
 - [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
+- [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
 - [Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available](https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available)
 - [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
 - [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
@@ -135,6 +135,10 @@
   - Spring Framework 7.0.11.1 (Enterprise)
   - Spring Framework 7.1.0.1 (Enterprise)
 ## Releases coming soon:
+
+- Spring Session 4.0.x (Dec 31)
+- Spring Ldap 4.0.x (Dec 31)
+- Spring Security 7.0.x (Dec 31)
 
 ## YouTube:
 
