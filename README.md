@@ -1,4 +1,4 @@
-# December 27
+# December 28
 
 ## News:
 
@@ -8,8 +8,8 @@
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
 - [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
 - [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
-- [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 - [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
+- [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 
 ## Releases coming soon:
 
@@ -31,4 +31,17 @@
 - [Spring AI Agent with Eric Bottard and Sebastien Deleuze on a Bootiful Podcast](https://www.youtube.com/watch?v=J6XFp2eMi0I) - Coffee + Software
 
 ## Demos:
+
+- [gemfire-data-ingest-demo](https://github.com/dashaun-tanzu/gemfire-data-ingest-demo) - Demonstrate Postgres vs Gemfire, writing and reading, a simple dataset, with zero optimizations.
+- [saa-concourse-pipelines-demo](https://github.com/dashaun-tanzu/saa-concourse-pipelines-demo) - Self-hosted Concourse demo that discovers Java/Spring Boot repos across GitHub orgs and GitLab groups, runs Spring Application Advisor against each, and opens upgrade pull/merge requests. Includes a local Nexus proxy for Spring Enterprise artifacts. Works on macOS and Linux.
+- [vuln-chain-3-4-14-demo](https://github.com/dashaun-tanzu/vuln-chain-3-4-14-demo) - Vulnerability chaining demo: a Spring Boot container image that scans clean in Trivy is still exploitable via one medium Spring CVE plus a container misconfiguration
+- [saa-cves-1-5-demo](https://github.com/dashaun-tanzu/saa-cves-1-5-demo) - Advisor demo from Spring Boot 1.5, OWASP dependency check for CVEs
+- [saa-cves-2-6-trivy-demo](https://github.com/dashaun-tanzu/saa-cves-2-6-trivy-demo) - Spring Application Advisor upgrading a Spring Boot 2.6 app, with Trivy counting CVEs before and after
+- [saa-patch-2-6-trivy-demo](https://github.com/dashaun-tanzu/saa-patch-2-6-trivy-demo) - Spring Application Advisor: upgrade Spring Boot 2.6 to 4.1, then patch every dependency to its latest patch release. CVE counts from Trivy scanning the advisor CycloneDX SBOM.
+- [saa-hello-world-2-6-demo](https://github.com/dashaun-tanzu/saa-hello-world-2-6-demo) - Demonstrating advisor --squash feature, builds native image
+- [saa-hello-world-1-5-demo](https://github.com/dashaun-tanzu/saa-hello-world-1-5-demo) - Spring Application Advisor Upgrade Example from Spring Boot 1.5
+- [advisor-pin-unpin-demo](https://github.com/dashaun-tanzu/advisor-pin-unpin-demo) - How Spring Application Advisor handles pinned dependency versions when you patch CVEs and then upgrade Spring Boot
+- [advisor-pin-unpin-petclinic-demo](https://github.com/dashaun-tanzu/advisor-pin-unpin-petclinic-demo) - Spring PetClinic patched with Spring Application Advisor, then upgraded from Spring Boot 2.7 and Java 8 to Boot 4.1, tracking startup, memory, CVEs, and pinned dependencies
+- [saa-petclinic-demo](https://github.com/dashaun-tanzu/saa-petclinic-demo) - Spring Application Advisor upgrading Spring PetClinic, from Java 8 and Spring Boot 2.7, step-by-step to the latest version of Spring Boot with a modern version of Java
+- [saa-petclinic-squashed-demo](https://github.com/dashaun-tanzu/saa-petclinic-squashed-demo) - Advisor upgrading Spring Pet Clinic from Spring Boot 2.7.3 using --squash, showing startup time and memory improvements
 
