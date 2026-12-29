@@ -1,4 +1,4 @@
-# December 28
+# December 29
 
 ## News:
 
@@ -19,6 +19,7 @@
 
 ## YouTube:
 
+- [100,000 YouTube Subscribers: What a Journey](https://www.youtube.com/watch?v=-WlGs-1qoeA) - Dan Vega
 - [JetBrains legend Vadim Briliantov](https://www.youtube.com/watch?v=XffusQ26wYI) - Coffee + Software
 - [OpenAI Skydive: An AI That Works Alongside You (First Look)](https://www.youtube.com/watch?v=6Vh6OyBQCeg) - Dan Vega
 - [Spring AI Agent: Build Multi-Step AI Agents in Java (RAG, MCP, A2A and More)](https://www.youtube.com/watch?v=wqEc46ZaMxI) - Coffee + Software
@@ -28,7 +29,6 @@
 - [Fullstack rendering with Spring and Compose HTML](https://www.youtube.com/watch?v=_MeIh0WIJwI) - Coffee + Software
 - [From Chat Memory to Sessions in Spring AI 2.1](https://www.youtube.com/watch?v=q1NpIQLP-uI) - Dan Vega
 - [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0) - Dan Vega
-- [Spring AI Agent with Eric Bottard and Sebastien Deleuze on a Bootiful Podcast](https://www.youtube.com/watch?v=J6XFp2eMi0I) - Coffee + Software
 
 ## Demos:
 
