@@ -1,4 +1,4 @@
-# December 29
+# December 30
 
 ## News:
 
@@ -6,8 +6,8 @@
 - [Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available](https://spring.io/blog/2026/12/24/spring-kafka-4)
 - [This Week in Spring - December 22nd, 2026](https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026)
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
-- [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
 - [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
+- [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
 - [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
 - [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 
@@ -19,6 +19,8 @@
 
 ## YouTube:
 
+- [Spring Office Hours: S6E02 - Community Potluck: Your Spring Questions, Answered](https://www.youtube.com/watch?v=POsg6oTnkNw) - SpringSourceDev
+- [S6E01 - 2027 Goals and Predictions](https://www.youtube.com/watch?v=0dkumb9zvnc) - SpringSourceDev
 - [100,000 YouTube Subscribers: What a Journey](https://www.youtube.com/watch?v=-WlGs-1qoeA) - Dan Vega
 - [JetBrains legend Vadim Briliantov](https://www.youtube.com/watch?v=XffusQ26wYI) - Coffee + Software
 - [OpenAI Skydive: An AI That Works Alongside You (First Look)](https://www.youtube.com/watch?v=6Vh6OyBQCeg) - Dan Vega
@@ -27,8 +29,6 @@
 - [Build a Stateless MCP Server with Spring AI 2.1](https://www.youtube.com/watch?v=af0i5p_dits) - Dan Vega
 - [Nano Banana 3: Edit One Part Without Changing the Rest](https://www.youtube.com/watch?v=WP0mTztX9lI) - Dan Vega
 - [Fullstack rendering with Spring and Compose HTML](https://www.youtube.com/watch?v=_MeIh0WIJwI) - Coffee + Software
-- [From Chat Memory to Sessions in Spring AI 2.1](https://www.youtube.com/watch?v=q1NpIQLP-uI) - Dan Vega
-- [Amazon Ergo + Spring AI   youtube 4k](https://www.youtube.com/watch?v=S3zLNSg8vb0) - Dan Vega
 
 ## Demos:
 
