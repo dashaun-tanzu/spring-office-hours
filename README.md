@@ -1,16 +1,22 @@
-# December 30
+# December 31
 
 ## News:
 
+- [This Year in Spring - December 29th, 2026 ](https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026)
 - [A Bootiful Podcast: Circle CI SVP Randy Shoup](https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup)
 - [Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available](https://spring.io/blog/2026/12/24/spring-kafka-4)
 - [This Week in Spring - December 22nd, 2026](https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026)
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
-- [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
 - [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
-- [A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu](https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale)
+- [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
 - [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 
+## Recent Enterprise Releases:
+
+- December 31
+  - Spring Session 3.4.x (Enterprise)
+  - Spring Ldap 3.2.x (Enterprise)
+  - Spring Security 6.4.x (Enterprise)
 ## Releases coming soon:
 
 - Spring Session 4.0.x (Dec 31)
