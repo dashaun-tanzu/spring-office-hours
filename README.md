@@ -1,7 +1,8 @@
-# December 31
+# January 1
 
 ## News:
 
+- [A Bootiful Podcast: JetBrains' Sebastian Aigner on Kotlin Compose Multiplatform](https://spring.io/blog/2026/12/31/a-bootiful-podcast-sebastian-aignar)
 - [This Year in Spring - December 29th, 2026 ](https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026)
 - [A Bootiful Podcast: Circle CI SVP Randy Shoup](https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup)
 - [Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available](https://spring.io/blog/2026/12/24/spring-kafka-4)
@@ -9,7 +10,6 @@
 - [Spring AI 2.1.1 and 2.0.4 Available Now](https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now)
 - [Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released)
 - [Spring Cloud 2026.0.1 (aka Paddington) Has Been Released](https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released)
-- [The X-Forwarded-* vs Forwarded Header Conundrum](https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults)
 
 ## Recent Enterprise Releases:
 
@@ -19,9 +19,7 @@
   - Spring Security 6.4.x (Enterprise)
 ## Releases coming soon:
 
-- Spring Session 4.0.x (Dec 31)
-- Spring Ldap 4.0.x (Dec 31)
-- Spring Security 7.0.x (Dec 31)
+- Spring Release Actions 0.0.11 (Jan 11)
 
 ## YouTube:
 
